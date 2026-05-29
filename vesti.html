@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vesti – Balkan Kripto</title>
+<meta name="description" content="Najnovije kripto vesti na srpskom — regulativa, tržište, tehnologija i dešavanja iz sveta blockchaina, jasno i bez senzacije." />
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div id="mouse-glow"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="assets/logo.svg" class="logo-mark" alt="Balkan Kripto" />
+    <div class="nav-logo-text">BALKAN <span>KRIPTO</span><small>Vesti</small></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Početna</a></li>
+    <li><a href="edukacija.html">Edukacija</a></li>
+    <li><a href="analize.html">Analize</a></li>
+    <li><a href="vesti.html" class="active">Vesti</a></li>
+    <li><a href="o-nama.html">O nama</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="btn-ghost">Prijava</a>
+    <a href="#feed" class="btn-primary">Najnovije →</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <a href="index.html">Početna</a>
+  <a href="edukacija.html">Edukacija</a>
+  <a href="analize.html">Analize</a>
+  <a href="vesti.html" class="active">Vesti</a>
+  <a href="o-nama.html">O nama</a>
+  <div class="mobile-nav-actions"><a href="#" class="btn-ghost">Prijava</a><a href="#feed" class="btn-primary">Najnovije →</a></div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-glow"></div>
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Početna</a><span class="sep">/</span><span class="current">Vesti</span></div>
+    <h1>Sve što je važno, <em>na jednom mestu.</em></h1>
+    <p>Regulativa, tržište, tehnologija i ključna dešavanja iz kripto sveta — filtrirano, provereno i objašnjeno na srpskom. Bez clickbait naslova.</p>
+    <div class="page-hero-meta">
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">30<span>+</span></div><div class="page-hero-meta-label">Vesti dnevno</div></div>
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">15<span>+</span></div><div class="page-hero-meta-label">Izvora</div></div>
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">5<span>min</span></div><div class="page-hero-meta-label">Prosečno čitanje</div></div>
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">100<span>%</span></div><div class="page-hero-meta-label">Provereno</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS LAYOUT -->
+<section class="section-pad" id="feed">
+  <div class="section-inner">
+    <div class="filter-bar reveal" style="margin-bottom:32px">
+      <button class="filter-tab active" data-filter="all">Sve</button>
+      <button class="filter-tab" data-filter="trziste">Tržište</button>
+      <button class="filter-tab" data-filter="regulativa">Regulativa</button>
+      <button class="filter-tab" data-filter="tehnologija">Tehnologija</button>
+      <button class="filter-tab" data-filter="defi">DeFi</button>
+      <button class="filter-tab" data-filter="balkan">Balkan</button>
+    </div>
+
+    <div class="search-box reveal">
+      <span class="s-ic">🔎</span>
+      <input type="search" id="newsSearch" placeholder="Pretraži vesti…" aria-label="Pretraži vesti" />
+    </div>
+
+    <div class="news-layout">
+      <!-- MAIN FEED -->
+      <div>
+        <!-- FEATURED -->
+        <a href="clanak.html?id=btc-etf" class="news-featured reveal" data-cat="trziste">
+          <canvas width="760" height="380" data-art="up" data-theme="orange"></canvas>
+          <div class="news-featured-overlay"></div>
+          <div class="news-featured-content">
+            <div style="display:flex;align-items:center;gap:10px">
+              <span class="live-badge"><span class="live-dot"></span>Najnovije</span>
+              <span class="tag tag-accent">Tržište</span>
+            </div>
+            <h2>Bitcoin probio $68.000 — institucije ponovo kupuju</h2>
+            <p>Priliv u spot ETF-ove dostigao je najviši nivo u poslednja tri meseca, dok se ponuda na berzama nastavlja smanjivati. Šta to znači za naredni period.</p>
+            <div style="display:flex;align-items:center;gap:12px;margin-top:16px;font-size:0.8rem;color:rgba(255,255,255,0.6)">
+              <span>pre 12 minuta</span><span class="dot" style="width:3px;height:3px;border-radius:50%;background:rgba(255,255,255,0.4)"></span><span>4 min čitanja</span>
+            </div>
+          </div>
+        </a>
+
+        <div class="news-feed" id="newsFeed">
+
+          <a href="#" class="news-item reveal" data-cat="regulativa">
+            <div class="news-thumb"><canvas width="180" height="110" data-art="shield" data-theme="blue"></canvas></div>
+            <div class="news-content">
+              <div class="news-meta"><span class="tag tag-blue">Regulativa</span><span class="dot"></span><span>pre 38 minuta</span></div>
+              <h3>EU finalizuje MiCA pravila — šta donosi za korisnike u regionu</h3>
+              <p>Nova regulativa uvodi jasnija pravila za berze i izdavaoce tokena, sa fokusom na zaštitu korisnika i transparentnost.</p>
+            </div>
+          </a>
+
+          <a href="#" class="news-item reveal reveal-delay-1" data-cat="tehnologija">
+            <div class="news-thumb"><canvas width="180" height="110" data-art="defi" data-theme="purple"></canvas></div>
+            <div class="news-content">
+              <div class="news-meta"><span class="tag tag-purple">Tehnologija</span><span class="dot"></span><span>pre 1 sat</span></div>
+              <h3>Ethereum L2 mreže oborile rekord u broju transakcija</h3>
+              <p>Skaliranje drugog sloja nastavlja da raste — niže naknade i veća propusnost privlače nove korisnike i aplikacije.</p>
+            </div>
+          </a>
+
+          <a href="#" class="news-item reveal reveal-delay-2" data-cat="balkan">
+            <div class="news-thumb"><canvas width="180" height="110" data-art="coins" data-theme="orange"></canvas></div>
+            <div class="news-content">
+              <div class="news-meta"><span class="tag tag-accent">Balkan</span><span class="dot"></span><span>pre 2 sata</span></div>
+              <h3>Sve više malih biznisa u regionu prihvata kripto plaćanja</h3>
+              <p>Od kafića do online prodavnica — pregled trenda usvajanja kriptovaluta kod malih preduzeća na Balkanu i šta ga pokreće.</p>
+            </div>
+          </a>
+
+          <a href="#" class="news-item reveal" data-cat="defi">
+            <div class="news-thumb"><canvas width="180" height="110" data-art="defi" data-theme="green"></canvas></div>
+            <div class="news-content">
+              <div class="news-meta"><span class="tag tag-green">DeFi</span><span class="dot"></span><span>pre 3 sata</span></div>
+              <h3>Ukupna zaključana vrednost u DeFi-ju prešla $120 milijardi</h3>
+              <p>Rast likvidnosti i prinosa ponovo budi interesovanje, ali analitičari upozoravaju na rizike pametnih ugovora.</p>
+            </div>
+          </a>
+
+          <a href="#" class="news-item reveal reveal-delay-1" data-cat="trziste">
+            <div class="news-thumb"><canvas width="180" height="110" data-art="down" data-theme="red"></canvas></div>
+            <div class="news-content">
+              <div class="news-meta"><span class="tag tag-red">Tržište</span><span class="dot"></span><span>pre 5 sati</span></div>
+              <h3>Altcoini korigovali nakon naglog rasta — zdrava pauza?</h3>
+              <p>Nakon nedelje snažnog rasta, deo manjih sredstava beleži korekciju. Razlažemo da li je reč o uzimanju profita ili promeni trenda.</p>
+            </div>
+          </a>
+
+          <a href="#" class="news-item reveal reveal-delay-2" data-cat="tehnologija">
+            <div class="news-thumb"><canvas width="180" height="110" data-art="wallet" data-theme="blue"></canvas></div>
+            <div class="news-content">
+              <div class="news-meta"><span class="tag tag-blue">Tehnologija</span><span class="dot"></span><span>pre 7 sati</span></div>
+              <h3>Novi standard za novčanike obećava jednostavnije iskustvo</h3>
+              <p>Account abstraction sazreva — cilj je da slanje kripta bude jednako lako kao slanje poruke, bez gubljenja kontrole nad sredstvima.</p>
+            </div>
+          </a>
+
+          <a href="#" class="news-item reveal" data-cat="regulativa">
+            <div class="news-thumb"><canvas width="180" height="110" data-art="shield" data-theme="orange"></canvas></div>
+            <div class="news-content">
+              <div class="news-meta"><span class="tag tag-blue">Regulativa</span><span class="dot"></span><span>pre 9 sati</span></div>
+              <h3>Poreski tretman kripta u regionu: šta treba da znaš</h3>
+              <p>Pregled aktuelnih pravila o prijavljivanju dobiti od kriptovaluta i najčešćih grešaka koje korisnici prave.</p>
+            </div>
+          </a>
+
+        </div>
+
+        <div class="pagination reveal">
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <button class="page-btn">→</button>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="news-sidebar">
+        <div class="sidebar-card glass-card reveal">
+          <div class="card-glow"></div>
+          <h4>🔥 U trendu</h4>
+          <div class="trending-item"><div class="trending-rank">1</div><div><div class="trending-title">Spot ETF prilivi na rekordnom nivou</div><div class="trending-cat">Tržište</div></div></div>
+          <div class="trending-item"><div class="trending-rank">2</div><div><div class="trending-title">MiCA regulativa stupa na snagu</div><div class="trending-cat">Regulativa</div></div></div>
+          <div class="trending-item"><div class="trending-rank">3</div><div><div class="trending-title">L2 mreže obaraju rekorde</div><div class="trending-cat">Tehnologija</div></div></div>
+          <div class="trending-item"><div class="trending-rank">4</div><div><div class="trending-title">DeFi TVL prešao $120 milijardi</div><div class="trending-cat">DeFi</div></div></div>
+          <div class="trending-item"><div class="trending-rank">5</div><div><div class="trending-title">Usvajanje kripta na Balkanu raste</div><div class="trending-cat">Balkan</div></div></div>
+        </div>
+
+        <div class="sidebar-card glass-card reveal reveal-delay-1">
+          <div class="card-glow"></div>
+          <h4>📊 Brzi pregled</h4>
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <div style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:0.85rem;color:var(--text-muted)">Bitcoin</span><span style="font-weight:700;color:#fff">$67.842 <span class="market-change up" style="font-size:0.8rem">+2,4%</span></span></div>
+            <div style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:0.85rem;color:var(--text-muted)">Ethereum</span><span style="font-weight:700;color:#fff">$3.284 <span class="market-change up" style="font-size:0.8rem">+1,9%</span></span></div>
+            <div style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:0.85rem;color:var(--text-muted)">Fear &amp; Greed</span><span style="font-weight:700;color:var(--accent)">72 · Pohlepa</span></div>
+            <div style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:0.85rem;color:var(--text-muted)">Dominacija BTC</span><span style="font-weight:700;color:#fff">54,2%</span></div>
+          </div>
+          <a href="analize.html" class="btn-outline" style="margin-top:20px;width:100%;justify-content:center">Sve analize →</a>
+        </div>
+
+        <div class="sidebar-card glass-card reveal reveal-delay-2" style="text-align:center">
+          <div class="card-glow"></div>
+          <h4 style="justify-content:center">📬 Dnevni brifing</h4>
+          <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.6;margin-bottom:16px">Najvažnije vesti svako jutro u tvom inboxu. Pet minuta, bez buke.</p>
+          <form onsubmit="return false" style="display:flex;flex-direction:column;gap:10px">
+            <input class="newsletter-input" type="email" placeholder="tvoj@email.com" />
+            <button class="btn-primary" type="submit" style="justify-content:center">Prijavi se →</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:12px;display:inline-flex"><img src="assets/logo.svg" class="logo-mark" alt="Balkan Kripto" /><div class="nav-logo-text">BALKAN <span>KRIPTO</span></div></a>
+        <p>Edukacija, analize i zajednica za sve koji žele da razumeju i napreduju u svetu kriptovaluta.</p>
+      </div>
+      <div class="footer-col"><h4>Platforma</h4><ul><li><a href="index.html">Početna</a></li><li><a href="edukacija.html">Edukacija</a></li><li><a href="analize.html">Analize</a></li><li><a href="vesti.html">Vesti</a></li></ul></div>
+      <div class="footer-col"><h4>Resursi</h4><ul><li><a href="vesti.html">Blog</a></li><li><a href="edukacija.html">Vodiči</a></li><li><a href="edukacija.html">Pojmovnik</a></li><li><a href="o-nama.html">Česta pitanja</a></li></ul></div>
+      <div class="footer-col"><h4>Kompanija</h4><ul><li><a href="o-nama.html">O nama</a></li><li><a href="o-nama.html">Kontakt</a></li><li><a href="#">Uslovi korišćenja</a></li><li><a href="#">Politika privatnosti</a></li></ul></div>
+      <div class="footer-social">
+        <h4>Pridruži se zajednici</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon" title="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a>
+          <a href="#" class="social-icon" title="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+          <a href="#" class="social-icon" title="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="#" class="social-icon" title="Twitter / X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2024 Balkan Kripto. Sva prava zadržana.</p><p>Napravljeno sa ❤️ za Balkan</p></div>
+    <div class="footer-disclaimer">⚠️ Nismo finansijski savetnici. Uvek radi svoje istraživanje pre donošenja investicionih odluka. Kripto tržište je visoko volatilno i nosi značajan finansijski rizik.</div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script src="assets/articles.js"></script>
+<script>
+// ---- Wire feed + featured to real articles (match by title) ----
+const TITLE2ID = {};
+Object.keys(window.BK_ARTICLES || {}).forEach(id => { TITLE2ID[BK_ARTICLES[id].title.trim()] = id; });
+document.querySelectorAll('.news-item, .news-featured').forEach(el => {
+  const h = el.querySelector('h3, h2');
+  if (!h) return;
+  const id = TITLE2ID[h.textContent.trim()];
+  if (id) el.setAttribute('href', 'clanak.html?id=' + id);
+});
+// ---- Trending → article ----
+const TREND2ID = {
+  'Spot ETF prilivi na rekordnom nivou': 'btc-etf',
+  'MiCA regulativa stupa na snagu': 'mica',
+  'L2 mreže obaraju rekorde': 'l2',
+  'DeFi TVL prešao $120 milijardi': 'defi-tvl',
+  'Usvajanje kripta na Balkanu raste': 'balkan-adoption'
+};
+document.querySelectorAll('.trending-item').forEach(item => {
+  const t = item.querySelector('.trending-title');
+  const id = t && TREND2ID[t.textContent.trim()];
+  if (id) { item.style.cursor = 'pointer'; item.addEventListener('click', () => location.href = 'clanak.html?id=' + id); }
+});
+
+// ---- Category filtering ----
+let activeFilter = 'all';
+function applyFilters() {
+  const q = (document.getElementById('newsSearch').value || '').toLowerCase().trim();
+  let visible = 0;
+  document.querySelectorAll('.news-item, .news-featured').forEach(card => {
+    const okCat = activeFilter === 'all' || card.dataset.cat === activeFilter;
+    const txt = card.textContent.toLowerCase();
+    const okQ = !q || txt.indexOf(q) !== -1;
+    const show = okCat && okQ;
+    card.style.display = show ? '' : 'none';
+    if (show) visible++;
+  });
+  let nr = document.getElementById('noResults');
+  if (!visible) {
+    if (!nr) { nr = document.createElement('div'); nr.id = 'noResults'; nr.className = 'no-results'; nr.innerHTML = '🔍 Nema rezultata za tvoju pretragu.'; document.getElementById('newsFeed').appendChild(nr); }
+  } else if (nr) nr.remove();
+}
+document.querySelectorAll('.filter-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    activeFilter = tab.dataset.filter;
+    applyFilters();
+  });
+});
+document.getElementById('newsSearch').addEventListener('input', applyFilters);
+</script>
+<script src="assets/news.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Zajednica – Balkan Kripto</title>
+<meta name="description" content="Telegram zajednica Balkan i Kripto — čitaj objave, otvaraj medije i linkove, i pridruži se najjačoj kripto zajednici na Balkanu." />
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+<link rel="stylesheet" href="assets/telegram.css" />
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div id="mouse-glow"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="assets/logo.svg" class="logo-mark" alt="Balkan Kripto" />
+    <div class="nav-logo-text">BALKAN <span>KRIPTO</span><small>Zajednica</small></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Početna</a></li>
+    <li><a href="edukacija.html">Edukacija</a></li>
+    <li><a href="analize.html">Analize</a></li>
+    <li><a href="vesti.html">Vesti</a></li>
+    <li><a href="o-nama.html">O nama</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="btn-ghost">Prijava</a>
+    <a href="https://t.me/BalkanIKripto" target="_blank" rel="noopener" class="btn-primary">Pridruži se →</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <a href="index.html">Početna</a>
+  <a href="edukacija.html">Edukacija</a>
+  <a href="analize.html">Analize</a>
+  <a href="vesti.html">Vesti</a>
+  <a href="o-nama.html">O nama</a>
+  <div class="mobile-nav-actions"><a href="#" class="btn-ghost">Prijava</a><a href="https://t.me/BalkanIKripto" target="_blank" rel="noopener" class="btn-primary">Pridruži se →</a></div>
+</div>
+
+<!-- HERO -->
+<section class="page-hero" style="padding-bottom:30px">
+  <div class="page-hero-glow"></div>
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Početna</a><span class="sep">/</span><span class="current">Zajednica</span></div>
+    <h1 style="font-size:clamp(2rem,5vw,3.2rem)">Telegram <em>zajednica</em></h1>
+    <p>Čitaj najnovije iz naše zajednice direktno ovde — bez instalacije Telegrama. Otvaraj medije i linkove, a kada poželiš da se uključiš u razgovor, pridruži se grupi jednim klikom.</p>
+  </div>
+</section>
+
+<section class="section-pad" style="padding-top:10px">
+  <div class="section-inner">
+
+    <!-- TELEGRAM WINDOW -->
+    <div class="tg-window reveal" id="tgWindow">
+      <div class="tg-header">
+        <div class="tg-avatar" id="tgAvatar">BIK</div>
+        <div class="tg-h-info">
+          <h3 id="tgName">Balkan i Kripto</h3>
+          <div class="tg-meta"><span id="tgMembers">učitavanje…</span><span class="online" id="tgOnline"></span></div>
+        </div>
+        <a class="tg-join" href="https://t.me/BalkanIKripto" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          <span class="j-txt">Pridruži se</span>
+        </a>
+      </div>
+
+      <div style="padding:18px 20px 0">
+        <div class="tg-pinned" id="tgPinned" style="display:none"></div>
+      </div>
+
+      <div class="tg-feed" id="tgFeed">
+        <!-- loading skeletons -->
+        <div class="tg-sk"><div class="skeleton sk-av"></div><div class="skeleton sk-bubble"><div class="skeleton sk-line" style="width:30%"></div><div class="skeleton sk-line" style="width:90%"></div><div class="skeleton sk-line" style="width:70%"></div></div></div>
+        <div class="tg-sk"><div class="skeleton sk-av"></div><div class="skeleton sk-bubble"><div class="skeleton sk-line" style="width:24%"></div><div class="skeleton sk-line" style="width:80%"></div><div class="skeleton sk-line" style="width:140px;height:120px;margin-top:4px"></div></div></div>
+        <div class="tg-sk"><div class="skeleton sk-av"></div><div class="skeleton sk-bubble"><div class="skeleton sk-line" style="width:28%"></div><div class="skeleton sk-line" style="width:95%"></div><div class="skeleton sk-line" style="width:60%"></div></div></div>
+      </div>
+
+      <div style="padding:0 20px 20px"><button class="tg-more" id="tgMore" style="display:none">Učitaj starije poruke</button></div>
+    </div>
+
+    <p style="text-align:center;font-size:0.8rem;color:var(--text-dim);margin-top:16px">🔒 Read-only prikaz · poruke ne možeš slati odavde · sadržaj se učitava sa zvaničnog Telegrama</p>
+  </div>
+</section>
+
+<!-- COMMUNITY HIGHLIGHTS -->
+<section class="section-pad" style="padding-top:20px">
+  <div class="section-inner">
+    <div class="text-center reveal" style="margin-bottom:44px">
+      <div class="section-label" style="justify-content:center">Zašto baš naša zajednica</div>
+      <h2 class="section-title">Više od <em>grupe</em></h2>
+    </div>
+    <div class="comm-hl-grid">
+      <div class="comm-hl glass-card reveal"><div class="card-glow"></div><div class="ic">📊</div><h4>Dnevni puls tržišta</h4><p>Brze analize, ključni nivoi i sažeci dešavanja — da uvek znaš šta se dešava.</p></div>
+      <div class="comm-hl glass-card reveal reveal-delay-1"><div class="card-glow"></div><div class="ic">🎓</div><h4>Učenje uz druge</h4><p>Pitaj bez stida — iskusniji članovi i tim pomažu početnicima svakog dana.</p></div>
+      <div class="comm-hl glass-card reveal reveal-delay-2"><div class="card-glow"></div><div class="ic">🛡️</div><h4>Zaštita od prevara</h4><p>Upozorenja na aktuelne šeme i saveti kako da sačuvaš svoja sredstva.</p></div>
+      <div class="comm-hl glass-card reveal reveal-delay-3"><div class="card-glow"></div><div class="ic">🤝</div><h4>Balkanski vajb</h4><p>Naš jezik, naši ljudi, bez elitizma — mesto gde kripto svet sreće Balkan.</p></div>
+    </div>
+    <div class="newsletter glass-card reveal" style="margin-top:40px">
+      <div class="newsletter-glow"></div>
+      <h2>Spreman da se <span style="color:var(--accent)">priključiš?</span></h2>
+      <p>Pridruži se besplatno i postani deo najbrže rastuće kripto zajednice na Balkanu.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <a href="https://t.me/BalkanIKripto" target="_blank" rel="noopener" class="btn-hero-primary">Pridruži se na Telegramu →</a>
+        <a href="edukacija.html" class="btn-hero-secondary">Počni da učiš</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:12px;display:inline-flex"><img src="assets/logo.svg" class="logo-mark" alt="Balkan Kripto" /><div class="nav-logo-text">BALKAN <span>KRIPTO</span></div></a>
+        <p>Edukacija, analize i zajednica za sve koji žele da razumeju i napreduju u svetu kriptovaluta.</p>
+      </div>
+      <div class="footer-col"><h4>Platforma</h4><ul><li><a href="index.html">Početna</a></li><li><a href="edukacija.html">Edukacija</a></li><li><a href="analize.html">Analize</a></li><li><a href="vesti.html">Vesti</a></li></ul></div>
+      <div class="footer-col"><h4>Resursi</h4><ul><li><a href="vesti.html">Blog</a></li><li><a href="edukacija.html">Vodiči</a></li><li><a href="edukacija.html">Pojmovnik</a></li><li><a href="o-nama.html">Česta pitanja</a></li></ul></div>
+      <div class="footer-col"><h4>Kompanija</h4><ul><li><a href="o-nama.html">O nama</a></li><li><a href="o-nama.html">Kontakt</a></li><li><a href="#">Uslovi korišćenja</a></li><li><a href="#">Politika privatnosti</a></li></ul></div>
+      <div class="footer-social">
+        <h4>Pridruži se zajednici</h4>
+        <div class="social-icons">
+          <a href="https://t.me/BalkanIKripto" target="_blank" rel="noopener" class="social-icon" title="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+          <a href="#" class="social-icon" title="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a>
+          <a href="#" class="social-icon" title="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="#" class="social-icon" title="Twitter / X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2024 Balkan Kripto. Sva prava zadržana.</p><p>Napravljeno sa ❤️ za Balkan</p></div>
+    <div class="footer-disclaimer">⚠️ Nismo finansijski savetnici. Uvek radi svoje istraživanje pre donošenja investicionih odluka.</div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script src="assets/telegram.js"></script>
+</body>
+</html>

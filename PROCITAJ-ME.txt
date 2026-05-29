@@ -1,0 +1,56 @@
+==========================================================
+  BALKAN KRIPTO  —  kako da testiraš sajt na telefonu
+==========================================================
+
+ŠTA TI TREBA
+  • Računar i telefon na ISTOJ Wi-Fi mreži.
+  • Node.js instaliran na računaru (imaš ga, jer si već pokretao server).
+
+----------------------------------------------------------
+1) POKRENI SERVER (na računaru)
+----------------------------------------------------------
+  • Dvoklik na fajl:  POKRENI-SERVER.bat
+    (ili otvori CMD u ovom folderu i ukucaj:  node server.js)
+
+  • U prozoru će se ispisati adrese, otprilike ovako:
+
+        Na ovom racunaru:   http://localhost:3000
+
+        Na telefonu / drugom uredjaju (ista Wi-Fi mreza):
+           -->  http://192.168.0.105:3000
+
+    Ona adresa sa brojevima (192.168.x.x) je ono što kucaš na telefonu.
+
+----------------------------------------------------------
+2) OTVORI NA TELEFONU
+----------------------------------------------------------
+  • U pregledaču na telefonu (Chrome/Safari) ukucaj baš tu adresu,
+    npr.:   http://192.168.0.105:3000
+  • Sajt bi trebalo odmah da se otvori.
+
+----------------------------------------------------------
+3) AKO SE NE OTVARA NA TELEFONU
+----------------------------------------------------------
+  • Prvi put kada pokreneš server, Windows može pitati
+    "Allow access" za Node.js  ->  klikni  ALLOW (dozvoli),
+    i to za Private/Privatne mreže.
+
+  • Proveri da su telefon i računar na ISTOJ Wi-Fi mreži
+    (ne mobilni internet na telefonu).
+
+  • Ako i dalje ne radi, privremeno isključi antivirus/firewall
+    ili dozvoli aplikaciji "Node.js" pristup mreži.
+
+  • Adresu možeš i ručno naći: na računaru otvori CMD i ukucaj
+        ipconfig
+    pa pronađi "IPv4 Address" (npr. 192.168.0.105) i dodaj :3000
+
+----------------------------------------------------------
+NAPOMENE
+----------------------------------------------------------
+  • Podaci uživo (cene, vesti, Telegram, prevod) rade samo kada
+    računar/telefon imaju internet — što je normalno.
+  • Dok testiraš, prozor sa serverom mora ostati otvoren.
+  • Zaustavljanje servera: u tom prozoru pritisni Ctrl + C.
+
+  Srećno testiranje! 🚀

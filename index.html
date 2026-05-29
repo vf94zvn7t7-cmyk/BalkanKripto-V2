@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Balkan Kripto – Kripto edukacija za Balkan</title>
+<meta name="description" content="Premium edukativna platforma za kripto tržište na Balkanu. Uči, analiziraj i gradi sigurnu finansijsku budućnost." />
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+<link rel="stylesheet" href="assets/home.css" />
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div id="mouse-glow"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="assets/logo.svg" class="logo-mark" alt="Balkan Kripto" />
+    <div class="nav-logo-text">BALKAN <span>KRIPTO</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Početna</a></li>
+    <li><a href="edukacija.html">Edukacija</a></li>
+    <li><a href="analize.html">Analize</a></li>
+    <li><a href="vesti.html">Vesti</a></li>
+    <li><a href="o-nama.html">O nama</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="btn-ghost">Prijava</a>
+    <a href="edukacija.html" class="btn-primary">Počni besplatno →</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-nav" id="mobile-nav">
+  <a href="index.html" class="active">Početna</a>
+  <a href="edukacija.html">Edukacija</a>
+  <a href="analize.html">Analize</a>
+  <a href="vesti.html">Vesti</a>
+  <a href="o-nama.html">O nama</a>
+  <div class="mobile-nav-actions">
+    <a href="#" class="btn-ghost">Prijava</a>
+    <a href="edukacija.html" class="btn-primary">Počni besplatno →</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-glow-left"></div>
+  <div class="hero-glow-right"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-badge"><span class="hero-badge-dot"></span> Premium kripto edukacija za Balkan</div>
+      <h1 class="hero-headline">Kripto nije kocka.<br><span class="line2">Nerazumevanje jeste.</span></h1>
+      <p class="hero-sub">Balkan Kripto je edukativna platforma koja ti pomaže da razumeš kripto tržište, donosiš bolje odluke i gradiš sigurnu finansijsku budućnost.</p>
+      <div class="hero-actions">
+        <a href="edukacija.html" class="btn-hero-primary">Počni besplatno <span>→</span></a>
+        <a href="edukacija.html" class="btn-hero-secondary">▶ Istraži edukaciju</a>
+      </div>
+      <div class="hero-social-proof">
+        <div class="avatar-stack">
+          <div class="avatar" style="background:linear-gradient(135deg,#FF8A1D,#c05a00)">A</div>
+          <div class="avatar" style="background:linear-gradient(135deg,#627EEA,#2e4ab8)">M</div>
+          <div class="avatar" style="background:linear-gradient(135deg,#4ade80,#15803d)">J</div>
+          <div class="avatar" style="background:linear-gradient(135deg,#f472b6,#be185d)">S</div>
+          <div class="avatar" style="background:linear-gradient(135deg,#a78bfa,#6d28d9)">K</div>
+        </div>
+        <div class="social-proof-text">
+          <div><strong>12.400+</strong> <span>članova se pridružilo</span></div>
+          <div class="stars">★★★★★ <span style="color:var(--text-muted)">4.9/5</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-visual-inner">
+        <div class="orb"></div>
+        <div class="energy-ring ring1"></div>
+        <div class="energy-ring ring2"></div>
+        <div class="phone-mockup">
+          <div class="phone-body">
+            <div class="phone-screen">
+              <div class="phone-header"><div class="phone-header-text">Portfolio</div><div style="font-size:0.6rem;color:rgba(255,255,255,0.3)">●●●</div></div>
+              <div class="phone-balance">€ 28,540.32</div>
+              <div class="phone-change">▲ +4.8% (24h)</div>
+              <div class="phone-chart">
+                <svg viewBox="0 0 200 60" preserveAspectRatio="none">
+                  <defs><linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF8A1D" stop-opacity="0.3"/><stop offset="100%" stop-color="#FF8A1D" stop-opacity="0"/></linearGradient></defs>
+                  <path d="M0,50 L20,42 L40,46 L60,30 L80,34 L100,18 L120,22 L140,10 L160,14 L180,6 L200,8" fill="none" stroke="#FF8A1D" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M0,50 L20,42 L40,46 L60,30 L80,34 L100,18 L120,22 L140,10 L160,14 L180,6 L200,8 L200,60 L0,60 Z" fill="url(#chartGrad)"/>
+                </svg>
+              </div>
+              <div class="phone-coin-row">
+                <div class="coin-info"><div class="coin-icon btc">₿</div><div><div class="coin-name">Bitcoin</div><div class="coin-sub">BTC</div></div></div>
+                <div class="coin-price"><div class="coin-price-val">€21,230.14</div><div class="coin-price-change up">+2.4%</div></div>
+              </div>
+              <div class="phone-coin-row">
+                <div class="coin-info"><div class="coin-icon eth">Ξ</div><div><div class="coin-name">Ethereum</div><div class="coin-sub">ETH</div></div></div>
+                <div class="coin-price"><div class="coin-price-val">€6,890.18</div><div class="coin-price-change up">+3.6%</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-coin btc-coin">₿</div>
+        <div class="floating-coin eth-coin">Ξ</div>
+        <div class="floating-card floating-card-1 glass-card" style="min-width:140px">
+          <div class="fc-label">BTC Dominance</div><div class="fc-value">52.41%</div><div class="fc-change" style="color:var(--red)">▼ -0.31%</div>
+        </div>
+        <div class="floating-card floating-card-2 glass-card" style="min-width:150px">
+          <div class="fc-label">Fear & Greed</div><div class="fc-value" style="color:var(--green)">73 – Greed</div>
+          <div style="margin-top:6px;height:6px;background:rgba(255,255,255,0.08);border-radius:3px;overflow:hidden"><div style="width:73%;height:100%;background:linear-gradient(90deg,#FF8A1D,#4ade80);border-radius:3px"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div id="stats-bar"><div class="stats-scroll-wrapper"><div class="stats-scroll-track" id="statsTrack"></div></div></div>
+
+<div class="section-divider"></div>
+
+<!-- MISSION -->
+<section id="mission">
+  <div class="section-inner">
+    <div class="mission-grid">
+      <div class="mission-left reveal">
+        <div class="section-label">Naša misija</div>
+        <h2 class="section-title">Verujemo da <em>svako</em> zaslužuje razumevanje.</h2>
+        <p class="mission-text"><strong>Bez hype-a, bez gurua, bez skrivenih namera.</strong> Tu smo da znanje učinimo jednostavnim, dostupnim i primenljivim — za svakog na Balkanu ko želi da gradi sigurniju finansijsku budućnost.</p>
+        <p class="mission-text">Kripto tržište ne mora da bude zbunjujuće. Sa pravim znanjem, možeš donositi <strong>pametne, informisane odluke</strong> — bez straha i bez hazarda.</p>
+        <a href="o-nama.html" class="btn-outline">Saznaj više o nama <span class="arrow">→</span></a>
+      </div>
+      <div class="mission-cards">
+        <div class="mission-card glass-card reveal reveal-delay-1"><div class="card-glow"></div><div class="mission-card-icon">📖</div><div class="mission-card-content"><h3>Dostupnost znanja</h3><p>Znanje treba da bude dostupno svima i mora da vodi do oslobađanja — finansijskog i mentalnog.</p></div><div class="mission-card-arrow">→</div></div>
+        <div class="mission-card glass-card reveal reveal-delay-2"><div class="card-glow"></div><div class="mission-card-icon">👥</div><div class="mission-card-content"><h3>Iskustvo tima</h3><p>Naš tim čine iskusni investitori i analitičari sa godinama iskustva na tržištu.</p></div><div class="mission-card-arrow">→</div></div>
+        <div class="mission-card glass-card reveal reveal-delay-3"><div class="card-glow"></div><div class="mission-card-icon">🎯</div><div class="mission-card-content"><h3>Pogled u budućnost</h3><p>Gradimo zajednicu koja je spremna za budućnost decentralizovanih finansija i Web3 sveta.</p></div><div class="mission-card-arrow">→</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section id="whatwedo">
+  <div class="section-inner">
+    <div class="whatwedo-header reveal">
+      <div class="section-label">Šta radimo?</div>
+      <h2 class="section-title">Sve što ti treba za <em>kripto uspeh</em></h2>
+      <p class="section-sub">Od osnova do naprednih strategija — sve na jednom mestu, na tvom jeziku.</p>
+    </div>
+    <div class="bento-grid">
+      <a href="vesti.html" class="bento-card large reveal reveal-delay-1" style="text-decoration:none;color:inherit">
+        <div class="bento-card-bg-glow" style="width:300px;height:300px;top:-100px;left:-100px"></div>
+        <div class="bento-icon">📰</div><h3>Edukativni članci</h3>
+        <p>Svaki dan donosimo vesti i analize na razumljiv način. Bez žargona, bez komplikovanih pojmova.</p>
+        <div class="bento-stat"><span class="bento-stat-num">500+</span><span class="bento-stat-label">objavljenih članaka</span></div>
+        <div class="bento-card-mini-visual"><div style="display:flex;flex-direction:column;gap:8px">
+          <div style="display:flex;align-items:center;gap:10px"><div style="width:32px;height:32px;background:rgba(255,138,29,0.15);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:0.9rem">📄</div><div><div style="font-size:0.75rem;font-weight:600;color:#fff">Kako funkcioniše blockchain?</div><div style="font-size:0.65rem;color:var(--text-dim)">5 min čitanja</div></div><div style="margin-left:auto;font-size:0.65rem;color:var(--accent)">NOVO</div></div>
+          <div style="display:flex;align-items:center;gap:10px"><div style="width:32px;height:32px;background:rgba(255,138,29,0.15);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:0.9rem">📄</div><div><div style="font-size:0.75rem;font-weight:600;color:#fff">DeFi za početnike</div><div style="font-size:0.65rem;color:var(--text-dim)">8 min čitanja</div></div></div>
+        </div></div>
+      </a>
+      <a href="analize.html" class="bento-card reveal reveal-delay-2" style="text-decoration:none;color:inherit">
+        <div class="bento-card-bg-glow" style="width:200px;height:200px;top:-60px;right:-60px"></div>
+        <div class="bento-icon">📊</div><h3>Analize tržišta</h3><p>Tehničke i fundamentalne analize koje ti pomažu da vidiš širu sliku.</p>
+        <div class="animated-bar-container">
+          <div class="animated-bar-row"><span class="animated-bar-label">BTC</span><div class="animated-bar-track"><div class="animated-bar-fill" data-width="0.82"></div></div><span style="font-size:0.65rem;color:#4ade80">+2.4%</span></div>
+          <div class="animated-bar-row"><span class="animated-bar-label">ETH</span><div class="animated-bar-track"><div class="animated-bar-fill" data-width="0.68"></div></div><span style="font-size:0.65rem;color:#4ade80">+3.6%</span></div>
+          <div class="animated-bar-row"><span class="animated-bar-label">SOL</span><div class="animated-bar-track"><div class="animated-bar-fill" data-width="0.54"></div></div><span style="font-size:0.65rem;color:#f87171">-1.2%</span></div>
+        </div>
+      </a>
+      <a href="edukacija.html" class="bento-card reveal reveal-delay-3" style="text-decoration:none;color:inherit">
+        <div class="bento-card-bg-glow" style="width:200px;height:200px;bottom:-60px;left:-60px"></div>
+        <div class="bento-icon">🎓</div><h3>Kursevi i vodiči</h3><p>Korak po korak vodiči za početnike i napredne investitore.</p>
+        <div class="bento-stat"><span class="bento-stat-num">24</span><span class="bento-stat-label">aktivna kursa</span></div>
+        <div style="margin-top:16px;display:flex;gap:6px;flex-wrap:wrap">
+          <span class="tag tag-accent">Početni</span><span class="tag tag-muted">Srednji</span><span class="tag tag-muted">Napredni</span><span class="tag tag-muted">DeFi</span>
+        </div>
+      </a>
+      <a href="o-nama.html" class="bento-card reveal reveal-delay-4" style="text-decoration:none;color:inherit">
+        <div class="bento-card-bg-glow" style="width:200px;height:200px;top:-60px;right:-60px"></div>
+        <div class="bento-icon">🤝</div><h3>Zajednica</h3><p>Zajednica koja motiviše, podržava i deli znanje. Učimo zajedno.</p>
+        <div class="bento-stat"><span class="bento-stat-num">12K+</span><span class="bento-stat-label">aktivnih članova</span></div>
+        <div style="margin-top:16px;display:flex;align-items:center">
+          <div style="display:flex">
+            <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#FF8A1D,#c05);border:2px solid var(--bg3);display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700;color:#fff">A</div>
+            <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#627EEA,#2e4a);border:2px solid var(--bg3);display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700;color:#fff;margin-left:-8px">M</div>
+            <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#4ade80,#158);border:2px solid var(--bg3);display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700;color:#fff;margin-left:-8px">J</div>
+            <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#f472b6,#be1);border:2px solid var(--bg3);display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700;color:#fff;margin-left:-8px">S</div>
+          </div>
+          <span style="margin-left:12px;font-size:0.7rem;color:var(--text-muted)">i još <span style="color:var(--accent);font-weight:700">12.000+</span></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES -->
+<section id="articles">
+  <div class="section-inner">
+    <div class="articles-header reveal">
+      <div><div class="section-label">Najnoviji članci</div><h2 class="section-title">Čitaj, <em>uči</em>, primeni</h2></div>
+      <a href="vesti.html" class="link-see-all">Pogledaj sve članke →</a>
+    </div>
+    <div class="articles-grid">
+      <a href="vesti.html" class="article-card reveal reveal-delay-1">
+        <div class="article-img"><div class="article-img-inner"><canvas width="400" height="220" data-art="wallet" data-theme="orange"></canvas></div><div class="article-img-overlay"></div><div class="article-category">Početni nivo</div></div>
+        <div class="article-body"><div class="article-meta"><span>⏱ 6 min čitanja</span><span class="article-meta-dot"></span><span>23. maj 2025.</span></div><div class="article-title">Kako otvoriti prvi novčanik?</div><div class="article-excerpt">Kripto novčanici mogu biti različitih vrsta i oblika, svaki sa sopstvenim prednostima i nedostacima. Saznaj koji je pravi za tebe.</div><div class="article-read-more">Pročitaj više →</div></div>
+      </a>
+      <a href="vesti.html" class="article-card reveal reveal-delay-2">
+        <div class="article-img"><div class="article-img-inner"><canvas width="400" height="220" data-art="down" data-theme="red"></canvas></div><div class="article-img-overlay"></div><div class="article-category">Strategija</div></div>
+        <div class="article-body"><div class="article-meta"><span>⏱ 7 min čitanja</span><span class="article-meta-dot"></span><span>20. maj 2025.</span></div><div class="article-title">Zašto većina ljudi gubi novac u kriptu?</div><div class="article-excerpt">Svaki dan hiljade ljudi uđe u svet kriptovaluta sa ciljem da zarade. Većina završi suprotno — evo zašto.</div><div class="article-read-more">Pročitaj više →</div></div>
+      </a>
+      <a href="vesti.html" class="article-card reveal reveal-delay-3">
+        <div class="article-img"><div class="article-img-inner"><canvas width="400" height="220" data-art="shield" data-theme="purple"></canvas></div><div class="article-img-overlay"></div><div class="article-category">Sigurnost</div></div>
+        <div class="article-body"><div class="article-meta"><span>⏱ 8 min čitanja</span><span class="article-meta-dot"></span><span>17. maj 2025.</span></div><div class="article-title">Vodič za sigurno ulaganje u kriptovalute</div><div class="article-excerpt">Svet kriptovaluta nudi ogromne prilike za rast i zaradu, ali dolazi i s mnogim rizicima. Zaštiti se pre nego što kreneš.</div><div class="article-read-more">Pročitaj više →</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section id="community">
+  <div class="section-inner">
+    <div class="community-inner">
+      <div class="community-left">
+        <div class="reveal"><div class="section-label">Zajednica</div><h2 class="section-title">Učimo <em>zajedno</em></h2><p class="section-sub">Pridruži se hiljadama investitora, entuzijasta i učenika koji dele znanje, analize i iskustva svakog dana.</p></div>
+        <div class="community-stats">
+          <div class="comm-stat-card glass-card reveal reveal-delay-1"><div class="comm-stat-num" data-count="12" data-suffix="K+">0</div><div class="comm-stat-label">Aktivnih članova</div></div>
+          <div class="comm-stat-card glass-card reveal reveal-delay-2"><div class="comm-stat-num" data-count="500" data-suffix="+">0</div><div class="comm-stat-label">Edukativnih članaka</div></div>
+          <div class="comm-stat-card glass-card reveal reveal-delay-3"><div class="comm-stat-num" data-count="4.9" data-decimals="1" data-suffix="/5">0</div><div class="comm-stat-label">Prosečna ocena</div></div>
+          <div class="comm-stat-card glass-card reveal reveal-delay-4"><div class="comm-stat-num">24<span>/7</span></div><div class="comm-stat-label">Podrška zajednice</div></div>
+        </div>
+        <div class="platform-icons reveal">
+          <div class="platform-icon"><span style="font-size:1.1rem">💬</span> Discord</div>
+          <div class="platform-icon"><span style="font-size:1.1rem">✈️</span> Telegram</div>
+          <div class="platform-icon"><span style="font-size:1.1rem">▶</span> YouTube</div>
+        </div>
+      </div>
+      <div class="community-right">
+        <div class="testimonials-stack">
+          <div class="testimonial-card glass-card reveal reveal-delay-1"><div class="testimonial-header"><div class="testimonial-avatar" style="background:linear-gradient(135deg,#FF8A1D,#FF6B00)">M</div><div><div class="testimonial-name">Marko Nikolić</div><div class="testimonial-sub">Beograd, Srbija</div></div></div><div class="testimonial-text">"Balkan Kripto mi je promenio pogled na investiranje. Konačno razumem šta radim i zašto — bez panic prodaja i FOMO kupovina."</div><div class="testimonial-stars">★★★★★</div></div>
+          <div class="testimonial-card glass-card reveal reveal-delay-2"><div class="testimonial-header"><div class="testimonial-avatar" style="background:linear-gradient(135deg,#4ade80,#15803d)">A</div><div><div class="testimonial-name">Ana Kovačević</div><div class="testimonial-sub">Zagreb, Hrvatska</div></div></div><div class="testimonial-text">"Kursevi su odlični, zajednica je super podrška. Osećam se mnogo sigurnije u svoja ulaganja."</div><div class="testimonial-stars">★★★★★</div></div>
+          <div class="testimonial-card glass-card reveal reveal-delay-3"><div class="testimonial-header"><div class="testimonial-avatar" style="background:linear-gradient(135deg,#627EEA,#3E59C1)">J</div><div><div class="testimonial-name">Jovan Petrović</div><div class="testimonial-sub">Sarajevo, BiH</div></div></div><div class="testimonial-text">"Analize su precizne i jasne. Preporučujem svakome ko želi ozbiljno da nauči kripto."</div><div class="testimonial-stars">★★★★★</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-bg"></div>
+  <div class="cta-grid-lines"></div>
+  <div class="cta-inner">
+    <div class="cta-emblem reveal"><img src="assets/logo.svg" alt="Balkan Kripto" /></div>
+    <h2 class="cta-title reveal reveal-delay-1">Uči, rasti, gradi <em>budućnost.</em></h2>
+    <p class="cta-subtitle reveal reveal-delay-2">Balkan Kripto je tvoja prednost u svetu koji se menja. Počni danas — besplatno.</p>
+    <div class="cta-actions reveal reveal-delay-3">
+      <a href="edukacija.html" class="btn-hero-primary" style="font-size:1rem;padding:16px 32px">Pridruži se besplatno →</a>
+      <a href="analize.html" class="btn-hero-secondary" style="font-size:1rem;padding:16px 32px">Istraži platformu</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:12px;display:inline-flex"><img src="assets/logo.svg" class="logo-mark" alt="Balkan Kripto" /><div class="nav-logo-text">BALKAN <span>KRIPTO</span></div></a>
+        <p>Edukacija, analize i zajednica za sve koji žele da razumeju i napreduju u svetu kriptovaluta.</p>
+      </div>
+      <div class="footer-col"><h4>Platforma</h4><ul><li><a href="index.html">Početna</a></li><li><a href="edukacija.html">Edukacija</a></li><li><a href="analize.html">Analize</a></li><li><a href="vesti.html">Vesti</a></li></ul></div>
+      <div class="footer-col"><h4>Resursi</h4><ul><li><a href="vesti.html">Blog</a></li><li><a href="edukacija.html">Vodiči</a></li><li><a href="edukacija.html">Pojmovnik</a></li><li><a href="o-nama.html">Česta pitanja</a></li></ul></div>
+      <div class="footer-col"><h4>Kompanija</h4><ul><li><a href="o-nama.html">O nama</a></li><li><a href="o-nama.html">Kontakt</a></li><li><a href="#">Uslovi korišćenja</a></li><li><a href="#">Politika privatnosti</a></li></ul></div>
+      <div class="footer-social">
+        <h4>Pridruži se zajednici</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon" title="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a>
+          <a href="#" class="social-icon" title="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+          <a href="#" class="social-icon" title="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="#" class="social-icon" title="Twitter / X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2024 Balkan Kripto. Sva prava zadržana.</p><p>Napravljeno sa ❤️ za Balkan</p></div>
+    <div class="footer-disclaimer">⚠️ Nismo finansijski savetnici. Uvek radi svoje istraživanje pre donošenja investicionih odluka. Kripto tržište je visoko volatilno i nosi značajan finansijski rizik.</div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

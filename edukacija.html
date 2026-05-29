@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Edukacija – Balkan Kripto</title>
+<meta name="description" content="Kursevi, vodiči i staze učenja za kripto — od osnova do naprednih strategija. Uči svojim tempom." />
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div id="mouse-glow"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="assets/logo.svg" class="logo-mark" alt="Balkan Kripto" />
+    <div class="nav-logo-text">BALKAN <span>KRIPTO</span><small>Edukacija</small></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Početna</a></li>
+    <li><a href="edukacija.html" class="active">Edukacija</a></li>
+    <li><a href="analize.html">Analize</a></li>
+    <li><a href="vesti.html">Vesti</a></li>
+    <li><a href="o-nama.html">O nama</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="btn-ghost">Prijava</a>
+    <a href="#kursevi" class="btn-primary">Počni besplatno →</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <a href="index.html">Početna</a>
+  <a href="edukacija.html" class="active">Edukacija</a>
+  <a href="analize.html">Analize</a>
+  <a href="vesti.html">Vesti</a>
+  <a href="o-nama.html">O nama</a>
+  <div class="mobile-nav-actions"><a href="#" class="btn-ghost">Prijava</a><a href="#kursevi" class="btn-primary">Počni besplatno →</a></div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-glow"></div>
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Početna</a><span class="sep">/</span><span class="current">Edukacija</span></div>
+    <h1>Nauči kripto <em>kako treba.</em></h1>
+    <p>Strukturirane staze učenja, praktični kursevi i vodiči — od prvog novčanika do naprednih DeFi strategija. Uči svojim tempom, bez žargona.</p>
+    <div class="page-hero-meta">
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">24<span>+</span></div><div class="page-hero-meta-label">Aktivnih kurseva</div></div>
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">180<span>+</span></div><div class="page-hero-meta-label">Video lekcija</div></div>
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">12K<span>+</span></div><div class="page-hero-meta-label">Polaznika</div></div>
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">100<span>%</span></div><div class="page-hero-meta-label">Besplatan start</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LEARNING PATH -->
+<section class="section-pad">
+  <div class="section-inner">
+    <div class="text-center reveal" style="margin-bottom:56px">
+      <div class="section-label" style="justify-content:center">Staza učenja</div>
+      <h2 class="section-title">Tvoj put od <em>nule do samostalnosti</em></h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Prati jasan, korak-po-korak plan koji te vodi kroz svaku fazu razumevanja kripto sveta.</p>
+    </div>
+    <div class="path-track">
+      <div class="path-step glass-card reveal reveal-delay-1"><div class="card-glow"></div><div class="path-step-num">01</div><h3>Osnove</h3><p>Šta je blockchain, kako rade kriptovalute, novčanici i prvi koraci na berzi.</p><div class="path-connector"></div></div>
+      <div class="path-step glass-card reveal reveal-delay-2"><div class="card-glow"></div><div class="path-step-num">02</div><h3>Sigurnost</h3><p>Zaštita sredstava, hladni novčanici, prepoznavanje prevara i bezbedne navike.</p><div class="path-connector"></div></div>
+      <div class="path-step glass-card reveal reveal-delay-3"><div class="card-glow"></div><div class="path-step-num">03</div><h3>Strategija</h3><p>Upravljanje rizikom, DCA, analiza tržišta i izgradnja portfolija.</p><div class="path-connector"></div></div>
+      <div class="path-step glass-card reveal reveal-delay-4"><div class="card-glow"></div><div class="path-step-num">04</div><h3>Napredno</h3><p>DeFi, staking, on-chain analiza i razumevanje narednog ciklusa.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="section-pad" id="kursevi" style="padding-top:0">
+  <div class="section-inner">
+    <div class="text-center reveal" style="margin-bottom:40px">
+      <div class="section-label" style="justify-content:center">Katalog kurseva</div>
+      <h2 class="section-title">Izaberi svoj <em>kurs</em></h2>
+    </div>
+    <div class="filter-bar reveal">
+      <button class="filter-tab active" data-filter="all">Svi</button>
+      <button class="filter-tab" data-filter="pocetni">Početni</button>
+      <button class="filter-tab" data-filter="srednji">Srednji</button>
+      <button class="filter-tab" data-filter="napredni">Napredni</button>
+      <button class="filter-tab" data-filter="defi">DeFi</button>
+      <button class="filter-tab" data-filter="sigurnost">Sigurnost</button>
+    </div>
+    <div class="course-grid" id="courseGrid">
+
+      <article class="course-card reveal" data-cat="pocetni">
+        <div class="course-thumb"><canvas width="380" height="170" data-art="wallet" data-theme="orange"></canvas><div class="course-thumb-overlay"></div><span class="tag tag-green course-level">Početni</span><span class="course-duration">Interaktivno</span></div>
+        <div class="course-body">
+          <h3>Kripto za apsolutne početnike</h3>
+          <p>Interaktivni kurs u stilu Duolingo-a — uči kroz vežbe šta je kripto, blockchain, novčanik i kako se sigurno šalje.</p>
+          <div class="course-meta"><span>📚 12 lekcija</span><span>👥 4.2K upisano</span><span>★ 4.9</span></div>
+          <div class="course-progress"><div class="course-progress-fill" style="--p:0.0"></div></div>
+          <div class="course-progress-label">✨ Interaktivno · uči svojim tempom</div>
+          <div class="course-footer"><span style="font-size:0.8rem;color:var(--green);font-weight:700">Besplatno</span><a href="kurs-pocetnici.html" class="course-cta">Započni kurs →</a></div>
+        </div>
+      </article>
+
+      <article class="course-card reveal" data-cat="sigurnost">
+        <div class="course-thumb"><canvas width="380" height="170" data-art="shield" data-theme="purple"></canvas><div class="course-thumb-overlay"></div><span class="tag tag-purple course-level">Sigurnost</span><span class="course-duration">1h 45min</span></div>
+        <div class="course-body">
+          <h3>Bezbednost i zaštita sredstava</h3>
+          <p>Hladni novčanici, seed fraze, 2FA i kako da prepoznaš prevare pre nego što izgubiš novac.</p>
+          <div class="course-meta"><span>📚 9 lekcija</span><span>👥 3.1K upisano</span><span>★ 5.0</span></div>
+          <div class="course-progress"><div class="course-progress-fill" style="--p:0.35"></div></div>
+          <div class="course-progress-label">35% završeno</div>
+          <div class="course-footer"><span style="font-size:0.8rem;color:var(--green);font-weight:700">Besplatno</span><span class="course-cta">Nastavi →</span></div>
+        </div>
+      </article>
+
+      <article class="course-card reveal" data-cat="srednji">
+        <div class="course-thumb"><canvas width="380" height="170" data-art="chart" data-theme="green"></canvas><div class="course-thumb-overlay"></div><span class="tag tag-accent course-level">Srednji</span><span class="course-duration">3h 30min</span></div>
+        <div class="course-body">
+          <h3>Tehnička analiza od nule</h3>
+          <p>Sveće, trendovi, podrška i otpor, indikatori — naučи da čitaš grafikon kao profesionalac.</p>
+          <div class="course-meta"><span>📚 18 lekcija</span><span>👥 2.7K upisano</span><span>★ 4.8</span></div>
+          <div class="course-progress"><div class="course-progress-fill" style="--p:0.0"></div></div>
+          <div class="course-progress-label">Nije započeto</div>
+          <div class="course-footer"><span style="font-size:0.8rem;color:var(--accent);font-weight:700">PRO</span><span class="course-cta">Pregledaj →</span></div>
+        </div>
+      </article>
+
+      <article class="course-card reveal" data-cat="defi">
+        <div class="course-thumb"><canvas width="380" height="170" data-art="defi" data-theme="blue"></canvas><div class="course-thumb-overlay"></div><span class="tag tag-blue course-level">DeFi</span><span class="course-duration">4h 05min</span></div>
+        <div class="course-body">
+          <h3>DeFi: decentralizovane finansije</h3>
+          <p>Likvidnost, staking, lending i yield farming — kako funkcioniše nova finansijska infrastruktura.</p>
+          <div class="course-meta"><span>📚 21 lekcija</span><span>👥 1.9K upisano</span><span>★ 4.7</span></div>
+          <div class="course-progress"><div class="course-progress-fill" style="--p:0.0"></div></div>
+          <div class="course-progress-label">Nije započeto</div>
+          <div class="course-footer"><span style="font-size:0.8rem;color:var(--accent);font-weight:700">PRO</span><span class="course-cta">Pregledaj →</span></div>
+        </div>
+      </article>
+
+      <article class="course-card reveal" data-cat="pocetni">
+        <div class="course-thumb"><canvas width="380" height="170" data-art="coins" data-theme="orange"></canvas><div class="course-thumb-overlay"></div><span class="tag tag-green course-level">Početni</span><span class="course-duration">1h 20min</span></div>
+        <div class="course-body">
+          <h3>Bitcoin: digitalno zlato</h3>
+          <p>Zašto Bitcoin postoji, kako radi halving, i koja je njegova uloga u modernom portfoliju.</p>
+          <div class="course-meta"><span>📚 8 lekcija</span><span>👥 5.4K upisano</span><span>★ 4.9</span></div>
+          <div class="course-progress"><div class="course-progress-fill" style="--p:1.0"></div></div>
+          <div class="course-progress-label" style="color:var(--green)">✓ Završeno</div>
+          <div class="course-footer"><span style="font-size:0.8rem;color:var(--green);font-weight:700">Besplatno</span><span class="course-cta">Ponovi →</span></div>
+        </div>
+      </article>
+
+      <article class="course-card reveal" data-cat="napredni">
+        <div class="course-thumb"><canvas width="380" height="170" data-art="up" data-theme="green"></canvas><div class="course-thumb-overlay"></div><span class="tag tag-red course-level">Napredni</span><span class="course-duration">5h 15min</span></div>
+        <div class="course-body">
+          <h3>On-chain analiza i ciklusi</h3>
+          <p>Čitanje mreže: aktivni novčanici, protok na berze, MVRV i kako prepoznati vrhove i dna ciklusa.</p>
+          <div class="course-meta"><span>📚 24 lekcije</span><span>👥 980 upisano</span><span>★ 4.9</span></div>
+          <div class="course-progress"><div class="course-progress-fill" style="--p:0.0"></div></div>
+          <div class="course-progress-label">Nije započeto</div>
+          <div class="course-footer"><span style="font-size:0.8rem;color:var(--accent);font-weight:700">PRO</span><span class="course-cta">Pregledaj →</span></div>
+        </div>
+      </article>
+
+      <article class="course-card reveal" data-cat="srednji">
+        <div class="course-thumb"><canvas width="380" height="170" data-art="chart" data-theme="orange"></canvas><div class="course-thumb-overlay"></div><span class="tag tag-accent course-level">Srednji</span><span class="course-duration">2h 50min</span></div>
+        <div class="course-body">
+          <h3>Upravljanje rizikom i psihologija</h3>
+          <p>Veličina pozicije, stop-loss, i kako da kontrolišeš emocije koje uništavaju portfolije.</p>
+          <div class="course-meta"><span>📚 14 lekcija</span><span>👥 2.2K upisano</span><span>★ 4.8</span></div>
+          <div class="course-progress"><div class="course-progress-fill" style="--p:0.6"></div></div>
+          <div class="course-progress-label">60% završeno</div>
+          <div class="course-footer"><span style="font-size:0.8rem;color:var(--green);font-weight:700">Besplatno</span><span class="course-cta">Nastavi →</span></div>
+        </div>
+      </article>
+
+      <article class="course-card reveal" data-cat="defi">
+        <div class="course-thumb"><canvas width="380" height="170" data-art="defi" data-theme="purple"></canvas><div class="course-thumb-overlay"></div><span class="tag tag-blue course-level">DeFi</span><span class="course-duration">2h 30min</span></div>
+        <div class="course-body">
+          <h3>Staking i pasivni prihod</h3>
+          <p>Kako sigurno zaraditi na držanju kripta — validatori, delegacija, rizici i realni prinosi.</p>
+          <div class="course-meta"><span>📚 11 lekcija</span><span>👥 1.5K upisano</span><span>★ 4.6</span></div>
+          <div class="course-progress"><div class="course-progress-fill" style="--p:0.0"></div></div>
+          <div class="course-progress-label">Nije započeto</div>
+          <div class="course-footer"><span style="font-size:0.8rem;color:var(--accent);font-weight:700">PRO</span><span class="course-cta">Pregledaj →</span></div>
+        </div>
+      </article>
+
+      <article class="course-card reveal" data-cat="sigurnost">
+        <div class="course-thumb"><canvas width="380" height="170" data-art="shield" data-theme="green"></canvas><div class="course-thumb-overlay"></div><span class="tag tag-purple course-level">Sigurnost</span><span class="course-duration">55min</span></div>
+        <div class="course-body">
+          <h3>Prepoznaj prevaru za 5 minuta</h3>
+          <p>Najčešće šeme na Balkanu — lažni „investitori", phishing, rug pull i kako da ostaneš zaštićen.</p>
+          <div class="course-meta"><span>📚 6 lekcija</span><span>👥 3.8K upisano</span><span>★ 5.0</span></div>
+          <div class="course-progress"><div class="course-progress-fill" style="--p:0.0"></div></div>
+          <div class="course-progress-label">Nije započeto</div>
+          <div class="course-footer"><span style="font-size:0.8rem;color:var(--green);font-weight:700">Besplatno</span><span class="course-cta">Započni kurs →</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section-pad" style="padding-top:0">
+  <div class="section-inner">
+    <div class="newsletter glass-card reveal">
+      <div class="newsletter-glow"></div>
+      <h2>Dobij nove lekcije <span style="color:var(--accent)">prvi</span></h2>
+      <p>Prijavi se i dobijaj nove kurseve, vodiče i edukativni sadržaj direktno u inbox. Bez spama.</p>
+      <form class="newsletter-form" onsubmit="return false">
+        <input class="newsletter-input" type="email" placeholder="tvoj@email.com" />
+        <button class="btn-hero-primary" type="submit">Prijavi se →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:12px;display:inline-flex"><img src="assets/logo.svg" class="logo-mark" alt="Balkan Kripto" /><div class="nav-logo-text">BALKAN <span>KRIPTO</span></div></a>
+        <p>Edukacija, analize i zajednica za sve koji žele da razumeju i napreduju u svetu kriptovaluta.</p>
+      </div>
+      <div class="footer-col"><h4>Platforma</h4><ul><li><a href="index.html">Početna</a></li><li><a href="edukacija.html">Edukacija</a></li><li><a href="analize.html">Analize</a></li><li><a href="vesti.html">Vesti</a></li></ul></div>
+      <div class="footer-col"><h4>Resursi</h4><ul><li><a href="vesti.html">Blog</a></li><li><a href="edukacija.html">Vodiči</a></li><li><a href="edukacija.html">Pojmovnik</a></li><li><a href="o-nama.html">Česta pitanja</a></li></ul></div>
+      <div class="footer-col"><h4>Kompanija</h4><ul><li><a href="o-nama.html">O nama</a></li><li><a href="o-nama.html">Kontakt</a></li><li><a href="#">Uslovi korišćenja</a></li><li><a href="#">Politika privatnosti</a></li></ul></div>
+      <div class="footer-social">
+        <h4>Pridruži se zajednici</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon" title="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a>
+          <a href="#" class="social-icon" title="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+          <a href="#" class="social-icon" title="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="#" class="social-icon" title="Twitter / X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2024 Balkan Kripto. Sva prava zadržana.</p><p>Napravljeno sa ❤️ za Balkan</p></div>
+    <div class="footer-disclaimer">⚠️ Nismo finansijski savetnici. Uvek radi svoje istraživanje pre donošenja investicionih odluka. Kripto tržište je visoko volatilno i nosi značajan finansijski rizik.</div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script src="assets/courses-data.js"></script>
+<script>
+// Course filtering
+document.querySelectorAll('.filter-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const f = tab.dataset.filter;
+    document.querySelectorAll('#courseGrid .course-card').forEach(card => {
+      const show = f === 'all' || card.dataset.cat === f;
+      card.style.display = show ? '' : 'none';
+    });
+  });
+});
+
+// Map course cards (by title) to interactive courses + reflect saved progress
+(function () {
+  const MAP = {
+    'Kripto za apsolutne početnike': 'pocetnici',
+    'Bezbednost i zaštita sredstava': 'bezbednost',
+    'Tehnička analiza od nule': 'ta',
+    'DeFi: decentralizovane finansije': 'defi',
+    'Bitcoin: digitalno zlato': 'bitcoin',
+    'On-chain analiza i ciklusi': 'onchain',
+    'Upravljanje rizikom i psihologija': 'rizik',
+    'Staking i pasivni prihod': 'staking',
+    'Prepoznaj prevaru za 5 minuta': 'prevare'
+  };
+  function lessonCount(id) {
+    const c = (window.BK_COURSES || {})[id];
+    if (!c) return 0;
+    let n = 0; c.units.forEach(u => n += u.lessons.length); return n;
+  }
+  function doneCount(id) {
+    try { return (JSON.parse(localStorage.getItem('bk_course_' + id + '_v1')) || { done: [] }).done.length; } catch (e) { return 0; }
+  }
+  document.querySelectorAll('#courseGrid .course-card').forEach(card => {
+    const h = card.querySelector('h3');
+    if (!h) return;
+    const id = MAP[h.textContent.trim()];
+    if (!id) return;
+    const url = 'kurs.html?kurs=' + id;
+    card.style.cursor = 'pointer';
+    card.addEventListener('click', e => { if (e.target.closest('a')) return; location.href = url; });
+    const cta = card.querySelector('.course-cta');
+    if (cta && cta.tagName === 'A') cta.setAttribute('href', url);
+    // reflect progress
+    const total = lessonCount(id), done = doneCount(id);
+    if (total) {
+      const pct = done / total;
+      const fill = card.querySelector('.course-progress-fill');
+      if (fill) fill.style.setProperty('--p', pct.toFixed(3));
+      const label = card.querySelector('.course-progress-label');
+      if (label) {
+        if (done === 0) label.innerHTML = '✨ Interaktivno · ' + total + ' lekcija';
+        else if (done >= total) { label.textContent = '✓ Završeno'; label.style.color = 'var(--green)'; }
+        else label.textContent = done + '/' + total + ' lekcija završeno';
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>

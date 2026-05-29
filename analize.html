@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Analize – Balkan Kripto</title>
+<meta name="description" content="Tržišne analize uživo, Fear & Greed indeks, tehnička i fundamentalna analiza kripto tržišta na srpskom jeziku." />
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div id="mouse-glow"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="assets/logo.svg" class="logo-mark" alt="Balkan Kripto" />
+    <div class="nav-logo-text">BALKAN <span>KRIPTO</span><small>Analize</small></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Početna</a></li>
+    <li><a href="edukacija.html">Edukacija</a></li>
+    <li><a href="analize.html" class="active">Analize</a></li>
+    <li><a href="vesti.html">Vesti</a></li>
+    <li><a href="o-nama.html">O nama</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="btn-ghost">Prijava</a>
+    <a href="#trziste" class="btn-primary">Pogledaj tržište →</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <a href="index.html">Početna</a>
+  <a href="edukacija.html">Edukacija</a>
+  <a href="analize.html" class="active">Analize</a>
+  <a href="vesti.html">Vesti</a>
+  <a href="o-nama.html">O nama</a>
+  <div class="mobile-nav-actions"><a href="#" class="btn-ghost">Prijava</a><a href="#trziste" class="btn-primary">Pogledaj tržište →</a></div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-glow"></div>
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Početna</a><span class="sep">/</span><span class="current">Analize</span></div>
+    <h1>Razumi tržište, <em>ne nagađaj ga.</em></h1>
+    <p>Tržišni podaci uživo, Fear &amp; Greed indeks, tehnička i fundamentalna analiza — sve na jednom mestu, objašnjeno jasno i bez senzacije.</p>
+    <div class="page-hero-meta">
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">150<span>+</span></div><div class="page-hero-meta-label">Praćenih sredstava</div></div>
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">24<span>/7</span></div><div class="page-hero-meta-label">Podaci uživo</div></div>
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">40<span>+</span></div><div class="page-hero-meta-label">Analiza mesečno</div></div>
+      <div class="page-hero-meta-item"><div class="page-hero-meta-num">0<span>%</span></div><div class="page-hero-meta-label">Hype-a</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET OVERVIEW -->
+<section class="section-pad" id="trziste" style="padding-bottom:0">
+  <div class="section-inner">
+    <div class="text-center reveal" style="margin-bottom:40px">
+      <div class="section-label" style="justify-content:center">Pregled tržišta</div>
+      <h2 class="section-title">Tržište <em>uživo</em></h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Najveće kriptovalute po tržišnoj kapitalizaciji sa kretanjem cene u poslednjih 7 dana.</p>
+    </div>
+
+    <div class="reveal" style="display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap">
+      <span class="live-badge" id="liveBadge"><span class="live-dot"></span>Uživo</span>
+      <span style="font-size:0.82rem;color:var(--text-dim)" id="marketUpdated">Učitavanje podataka…</span>
+      <span style="font-size:0.78rem;color:var(--text-dim);margin-left:auto">Podaci: <a href="https://www.coingecko.com" target="_blank" rel="noopener" style="color:var(--text-muted)">CoinGecko</a></span>
+    </div>
+
+    <div class="glass-card reveal" style="padding:8px 8px;overflow-x:auto">
+      <table class="market-table">
+        <thead>
+          <tr>
+            <th style="width:36px">#</th>
+            <th>Sredstvo</th>
+            <th class="num">Cena</th>
+            <th class="num">24h</th>
+            <th class="num">7d</th>
+            <th class="num">Tržišna kap.</th>
+            <th class="num">7d grafikon</th>
+          </tr>
+        </thead>
+        <tbody id="marketBody">
+          <tr>
+            <td>1</td>
+            <td><div class="market-coin"><div class="market-coin-icon" style="background:rgba(255,138,29,0.15);color:var(--accent)">₿</div><div><div class="market-coin-name">Bitcoin</div><div class="market-coin-sym">BTC</div></div></div></td>
+            <td class="num">$67.842</td>
+            <td class="num market-change up">+2,4%</td>
+            <td class="num market-change up">+8,1%</td>
+            <td class="num">$1,34T</td>
+            <td class="num"><div class="market-spark" data-dir="up"></div></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><div class="market-coin"><div class="market-coin-icon" style="background:rgba(98,126,234,0.15);color:var(--blue)">Ξ</div><div><div class="market-coin-name">Ethereum</div><div class="market-coin-sym">ETH</div></div></div></td>
+            <td class="num">$3.284</td>
+            <td class="num market-change up">+1,9%</td>
+            <td class="num market-change up">+5,6%</td>
+            <td class="num">$394B</td>
+            <td class="num"><div class="market-spark" data-dir="up"></div></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><div class="market-coin"><div class="market-coin-icon" style="background:rgba(74,222,128,0.12);color:var(--green)">◎</div><div><div class="market-coin-name">Solana</div><div class="market-coin-sym">SOL</div></div></div></td>
+            <td class="num">$172,40</td>
+            <td class="num market-change down">−1,2%</td>
+            <td class="num market-change up">+12,3%</td>
+            <td class="num">$80B</td>
+            <td class="num"><div class="market-spark" data-dir="up"></div></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td><div class="market-coin"><div class="market-coin-icon" style="background:rgba(167,139,250,0.15);color:var(--purple)">✕</div><div><div class="market-coin-name">XRP</div><div class="market-coin-sym">XRP</div></div></div></td>
+            <td class="num">$0,524</td>
+            <td class="num market-change down">−0,8%</td>
+            <td class="num market-change down">−3,4%</td>
+            <td class="num">$29B</td>
+            <td class="num"><div class="market-spark" data-dir="down"></div></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td><div class="market-coin"><div class="market-coin-icon" style="background:rgba(255,138,29,0.12);color:var(--accent-soft)">＄</div><div><div class="market-coin-name">BNB</div><div class="market-coin-sym">BNB</div></div></div></td>
+            <td class="num">$598,10</td>
+            <td class="num market-change up">+0,6%</td>
+            <td class="num market-change up">+4,2%</td>
+            <td class="num">$87B</td>
+            <td class="num"><div class="market-spark" data-dir="up"></div></td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td><div class="market-coin"><div class="market-coin-icon" style="background:rgba(98,126,234,0.12);color:var(--blue)">₳</div><div><div class="market-coin-name">Cardano</div><div class="market-coin-sym">ADA</div></div></div></td>
+            <td class="num">$0,448</td>
+            <td class="num market-change down">−2,1%</td>
+            <td class="num market-change down">−6,8%</td>
+            <td class="num">$15B</td>
+            <td class="num"><div class="market-spark" data-dir="down"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SENTIMENT -->
+<section class="section-pad">
+  <div class="section-inner">
+    <div class="text-center reveal" style="margin-bottom:48px">
+      <div class="section-label" style="justify-content:center">Sentiment tržišta</div>
+      <h2 class="section-title">Kako se tržište <em>oseća danas</em></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:24px" class="sentiment-grid">
+      <div class="glass-card reveal" style="padding:36px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+        <div class="card-glow"></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;width:100%;gap:12px;margin-bottom:6px;flex-wrap:wrap">
+          <div class="section-label" style="margin:0">Fear &amp; Greed</div>
+          <select id="fngSelect" class="fng-select" aria-label="Izaberi valutu">
+            <option value="market">Tržište (ukupno)</option>
+          </select>
+        </div>
+        <div class="gauge-wrap" style="margin-top:16px">
+          <div class="gauge" id="fngGauge" data-value="50">
+            <div class="gauge-value"><div class="gauge-num">–</div><div class="gauge-label">Učitavanje</div></div>
+          </div>
+        </div>
+        <p id="fngNote" style="font-size:0.86rem;color:var(--text-muted);max-width:330px;margin-top:24px;line-height:1.6">Učitavanje indeksa… Možeš izabrati valutu iznad ili kliknuti na red u tabeli.</p>
+      </div>
+      <div class="glass-card reveal reveal-delay-1" style="padding:36px">
+        <div class="card-glow"></div>
+        <h3 style="font-size:1.3rem;font-weight:800;color:#fff;margin-bottom:8px">Šta ovo zapravo znači?</h3>
+        <p style="font-size:0.9rem;color:var(--text-muted);line-height:1.7;margin-bottom:24px">Indeks straha i pohlepe meri emocije tržišta na skali od 0 do 100. Koristimo ga kao kontra-indikator, ne kao signal za kupovinu.</p>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-radius:12px;background:rgba(248,113,113,0.06);border:1px solid rgba(248,113,113,0.15)"><span style="font-weight:700;color:#fff">0–25 · Ekstremni strah</span><span style="font-size:0.8rem;color:var(--text-dim)">Potencijalna prilika</span></div>
+          <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-radius:12px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06)"><span style="font-weight:700;color:#fff">25–55 · Neutralno</span><span style="font-size:0.8rem;color:var(--text-dim)">Bez jasnog signala</span></div>
+          <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-radius:12px;background:rgba(255,138,29,0.06);border:1px solid rgba(255,138,29,0.18)"><span style="font-weight:700;color:#fff">55–100 · Pohlepa</span><span style="font-size:0.8rem;color:var(--accent)">Trenutno ovde — oprez</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRADE IDEAS / SIGNALI -->
+<section class="section-pad" style="padding-top:0">
+  <div class="section-inner">
+    <div class="text-center reveal" style="margin-bottom:28px">
+      <div class="section-label" style="justify-content:center">Trejd ideje</div>
+      <h2 class="section-title">Long ili <em>short?</em></h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Automatski signali izvedeni iz živih podataka — i ocena zajednice. Glasaj koliko je trejd dobar.</p>
+    </div>
+    <div class="signal-disclaimer reveal">⚠️ <strong>Nije finansijski savet.</strong> Ovi signali se računaju automatski iz tržišnih podataka (trend, momentum, raspon, volatilnost) i služe isključivo za edukaciju. Uvek radi svoje istraživanje. Glasanje zajednice se trenutno čuva lokalno na tvom uređaju.</div>
+    <div class="trade-grid" id="tradeGrid">
+      <div class="no-results" style="grid-column:1/-1">Učitavanje signala…</div>
+    </div>
+  </div>
+</section>
+
+<!-- ANALYSIS ARTICLES -->
+<section class="section-pad" style="padding-top:0">
+  <div class="section-inner">
+    <div class="text-center reveal" style="margin-bottom:40px">
+      <div class="section-label" style="justify-content:center">Najnovije analize</div>
+      <h2 class="section-title">Dublji <em>uvid</em></h2>
+    </div>
+    <div class="filter-bar reveal">
+      <button class="filter-tab active" data-filter="all">Sve</button>
+      <button class="filter-tab" data-filter="tehnicka">Tehnička</button>
+      <button class="filter-tab" data-filter="fundamentalna">Fundamentalna</button>
+      <button class="filter-tab" data-filter="makro">Makro</button>
+      <button class="filter-tab" data-filter="onchain">On-chain</button>
+    </div>
+    <div class="analysis-grid" id="analysisGrid">
+
+      <article class="analysis-card glass-card reveal" data-cat="tehnicka">
+        <div class="card-glow"></div>
+        <div class="analysis-card-head">
+          <div class="analysis-author">
+            <div class="analysis-avatar" style="background:linear-gradient(135deg,var(--accent),var(--accent2))">MN</div>
+            <div><div class="analysis-author-name">Marko Nikolić</div><div class="analysis-author-role">Tehnički analitičar</div></div>
+          </div>
+          <span class="tag tag-accent" style="margin-left:auto">Tehnička</span>
+        </div>
+        <h3>BTC testira ključni otpor na $68K — šta dalje?</h3>
+        <p>Bitcoin se približava zoni otpora koja je tri puta odbijala cenu. Analiziramo zapreminu, RSI divergenciju i scenarije za narednu nedelju.</p>
+        <div class="analysis-foot"><span>5 min čitanja</span><div class="analysis-tags"><span class="tag tag-muted">BTC</span><span class="tag tag-muted">RSI</span></div></div>
+      </article>
+
+      <article class="analysis-card glass-card reveal reveal-delay-1" data-cat="onchain">
+        <div class="card-glow"></div>
+        <div class="analysis-card-head">
+          <div class="analysis-author">
+            <div class="analysis-avatar" style="background:linear-gradient(135deg,var(--green),#22c55e)">JS</div>
+            <div><div class="analysis-author-name">Jelena Stojanović</div><div class="analysis-author-role">On-chain analitičar</div></div>
+          </div>
+          <span class="tag tag-green" style="margin-left:auto">On-chain</span>
+        </div>
+        <h3>Dugoročni držaoci ne prodaju — šta nam to govori</h3>
+        <p>On-chain podaci pokazuju da se ponuda na berzama smanjuje već četiri meseca. Pogledali smo MVRV, protok i ponašanje „pametnog novca".</p>
+        <div class="analysis-foot"><span>7 min čitanja</span><div class="analysis-tags"><span class="tag tag-muted">MVRV</span><span class="tag tag-muted">Supply</span></div></div>
+      </article>
+
+      <article class="analysis-card glass-card reveal reveal-delay-2" data-cat="makro">
+        <div class="card-glow"></div>
+        <div class="analysis-card-head">
+          <div class="analysis-author">
+            <div class="analysis-avatar" style="background:linear-gradient(135deg,var(--blue),#4f46e5)">DP</div>
+            <div><div class="analysis-author-name">Dušan Petrović</div><div class="analysis-author-role">Makro analitičar</div></div>
+          </div>
+          <span class="tag tag-blue" style="margin-left:auto">Makro</span>
+        </div>
+        <h3>Kamatne stope i kripto: veza koju mnogi ignorišu</h3>
+        <p>Odluke centralnih banaka direktno utiču na apetit za rizik. Objašnjavamo kako likvidnost pokreće cikluse i šta pratiti u narednom kvartalu.</p>
+        <div class="analysis-foot"><span>9 min čitanja</span><div class="analysis-tags"><span class="tag tag-muted">FED</span><span class="tag tag-muted">Likvidnost</span></div></div>
+      </article>
+
+      <article class="analysis-card glass-card reveal reveal-delay-3" data-cat="fundamentalna">
+        <div class="card-glow"></div>
+        <div class="analysis-card-head">
+          <div class="analysis-author">
+            <div class="analysis-avatar" style="background:linear-gradient(135deg,var(--purple),#7c3aed)">AK</div>
+            <div><div class="analysis-author-name">Ana Kovačević</div><div class="analysis-author-role">Fundamentalni analitičar</div></div>
+          </div>
+          <span class="tag tag-purple" style="margin-left:auto">Fundamentalna</span>
+        </div>
+        <h3>Ethereum nakon nadogradnje: vrednost ili hype?</h3>
+        <p>Razlažemo prihode mreže, aktivnost developera i realnu upotrebu. Da li trenutna procena odražava fundamentalne pokazatelje ili očekivanja?</p>
+        <div class="analysis-foot"><span>8 min čitanja</span><div class="analysis-tags"><span class="tag tag-muted">ETH</span><span class="tag tag-muted">Prihodi</span></div></div>
+      </article>
+
+      <article class="analysis-card glass-card reveal" data-cat="tehnicka">
+        <div class="card-glow"></div>
+        <div class="analysis-card-head">
+          <div class="analysis-author">
+            <div class="analysis-avatar" style="background:linear-gradient(135deg,var(--accent),var(--accent2))">MN</div>
+            <div><div class="analysis-author-name">Marko Nikolić</div><div class="analysis-author-role">Tehnički analitičar</div></div>
+          </div>
+          <span class="tag tag-accent" style="margin-left:auto">Tehnička</span>
+        </div>
+        <h3>Solana: paraboličan rast ili pregrejano tržište?</h3>
+        <p>SOL je porastao 12% za nedelju dana. Gledamo Fibonacci nivoe, zonu preopterećenosti i gde bi se zdrava korekcija mogla zaustaviti.</p>
+        <div class="analysis-foot"><span>6 min čitanja</span><div class="analysis-tags"><span class="tag tag-muted">SOL</span><span class="tag tag-muted">Fib</span></div></div>
+      </article>
+
+      <article class="analysis-card glass-card reveal reveal-delay-1" data-cat="makro">
+        <div class="card-glow"></div>
+        <div class="analysis-card-head">
+          <div class="analysis-author">
+            <div class="analysis-avatar" style="background:linear-gradient(135deg,var(--blue),#4f46e5)">DP</div>
+            <div><div class="analysis-author-name">Dušan Petrović</div><div class="analysis-author-role">Makro analitičar</div></div>
+          </div>
+          <span class="tag tag-blue" style="margin-left:auto">Makro</span>
+        </div>
+        <h3>Halving je iza nas — istorija vs. ovaj ciklus</h3>
+        <p>Upoređujemo prethodna tri halving ciklusa sa trenutnim. Šta se ponavlja, šta je drugačije i zašto „ovaj put je drugačije" treba uzeti s rezervom.</p>
+        <div class="analysis-foot"><span>10 min čitanja</span><div class="analysis-tags"><span class="tag tag-muted">Halving</span><span class="tag tag-muted">Ciklus</span></div></div>
+      </article>
+
+    </div>
+
+    <div class="pagination reveal">
+      <button class="page-btn active">1</button>
+      <button class="page-btn">2</button>
+      <button class="page-btn">3</button>
+      <button class="page-btn">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- DISCLAIMER CTA -->
+<section class="section-pad" style="padding-top:0">
+  <div class="section-inner">
+    <div class="newsletter glass-card reveal">
+      <div class="newsletter-glow"></div>
+      <h2>Analize u tvom <span style="color:var(--accent)">inboxu</span></h2>
+      <p>Nedeljni pregled tržišta, ključni nivoi i ono što je zaista važno — bez buke i bez finansijskih saveta.</p>
+      <form class="newsletter-form" onsubmit="return false">
+        <input class="newsletter-input" type="email" placeholder="tvoj@email.com" />
+        <button class="btn-hero-primary" type="submit">Prijavi se →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:12px;display:inline-flex"><img src="assets/logo.svg" class="logo-mark" alt="Balkan Kripto" /><div class="nav-logo-text">BALKAN <span>KRIPTO</span></div></a>
+        <p>Edukacija, analize i zajednica za sve koji žele da razumeju i napreduju u svetu kriptovaluta.</p>
+      </div>
+      <div class="footer-col"><h4>Platforma</h4><ul><li><a href="index.html">Početna</a></li><li><a href="edukacija.html">Edukacija</a></li><li><a href="analize.html">Analize</a></li><li><a href="vesti.html">Vesti</a></li></ul></div>
+      <div class="footer-col"><h4>Resursi</h4><ul><li><a href="vesti.html">Blog</a></li><li><a href="edukacija.html">Vodiči</a></li><li><a href="edukacija.html">Pojmovnik</a></li><li><a href="o-nama.html">Česta pitanja</a></li></ul></div>
+      <div class="footer-col"><h4>Kompanija</h4><ul><li><a href="o-nama.html">O nama</a></li><li><a href="o-nama.html">Kontakt</a></li><li><a href="#">Uslovi korišćenja</a></li><li><a href="#">Politika privatnosti</a></li></ul></div>
+      <div class="footer-social">
+        <h4>Pridruži se zajednici</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon" title="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a>
+          <a href="#" class="social-icon" title="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+          <a href="#" class="social-icon" title="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="#" class="social-icon" title="Twitter / X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2024 Balkan Kripto. Sva prava zadržana.</p><p>Napravljeno sa ❤️ za Balkan</p></div>
+    <div class="footer-disclaimer">⚠️ Nismo finansijski savetnici. Uvek radi svoje istraživanje pre donošenja investicionih odluka. Kripto tržište je visoko volatilno i nosi značajan finansijski rizik.</div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script src="assets/market.js"></script>
+<script src="assets/signals.js"></script>
+<script>
+// Analysis filtering
+document.querySelectorAll('.filter-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const f = tab.dataset.filter;
+    document.querySelectorAll('#analysisGrid .analysis-card').forEach(card => {
+      const show = f === 'all' || card.dataset.cat === f;
+      card.style.display = show ? '' : 'none';
+    });
+  });
+});
+</script>
+</body>
+</html>
